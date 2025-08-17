@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" role="application" aria-label="Calculator">
+    <header class="topbar">
+      <div class="brand"> Calculator</div>
+      <div class="actions">
+        <div class="chip" id="theme-toggle" role="button" aria-pressed="false" title="Toggle contrast">Contrast</div>
+        <div class="chip" id="copy" role="button" title="Copy result">Copy</div>
+      </div>
+    </header>
+
+    <section class="display">
+      <div class="history" id="history" aria-live="polite"></div>
+      <input id="screen" class="screen" type="text" value="0" inputmode="none" aria-label="Result" readonly />
+    </section>
+
+    <section class="grid" aria-label="Keypad">
+      <button class="key danger" data-key="AC" aria-label="All Clear">AC</button>
+      <button class="key danger" data-key="DEL" aria-label="Delete">DEL</button>
+      <button class="key op" data-key="(" aria-label="Left parenthesis">(</button>
+      <button class="key op" data-key=")" aria-label="Right parenthesis">)</button>
+
+      <button class="key" data-key="7">7</button>
+      <button class="key" data-key="8">8</button>
+      <button class="key" data-key="9">9</button>
+      <button class="key op" data-key="/" aria-label="Divide">÷</button>
+
+      <button class="key" data-key="4">4</button>
+      <button class="key" data-key="5">5</button>
+      <button class="key" data-key="6">6</button>
+      <button class="key op" data-key="*" aria-label="Multiply">×</button>
+
+      <button class="key" data-key="1">1</button>
+      <button class="key" data-key="2">2</button>
+      <button class="key" data-key="3">3</button>
+      <button class="key op" data-key="-" aria-label="Minus">−</button>
+
+      <button class="key span-2" data-key="0">0</button>
+      <button class="key" data-key=".">.</button>
+      <button class="key ok" data-key="=" aria-label="Equals">=</button>
+
+      <button class="key op span-2" data-key="%" aria-label="Percent">%</button>
+      <button class="key op span-2" data-key="+" aria-label="Plus">+</button>
+    </section>
+  </main>
+
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
